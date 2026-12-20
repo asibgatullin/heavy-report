@@ -1,0 +1,26 @@
+/node_modules
+/vendor
+Homestead.json
+Homestead.yaml
+.env
+.phpunit.result.cache
+tmp/
+/storage/debugbar
+
+/public/*
+!/public/.htaccess
+!/public/favicon.ico
+!/public/index.php
+!/public/robots.txt
+!/public/web.config
+
+/resources/mix
+
+#JetBrains
+.DS_Store
+.idea
+
+# Emacs
+*~
+\#*\#
+.\#*
